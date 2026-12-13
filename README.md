@@ -1,6 +1,6 @@
 # Hi, I'm Waleed 👋
 
-I'm a **full-stack web developer** focused on building polished, production-minded web experiences. My projects span responsive frontend design, animation and interaction, content-driven apps, and backend features like authentication, databases, and real-time messaging.
+I'm a **full-stack web developer/Hybrid Developer** focused on building polished, production-minded web experiences. My projects span responsive frontend design, animation and interaction, content-driven apps, and backend features like authentication, databases, and real-time messaging.
 
 ## What I build
 
