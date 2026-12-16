@@ -23,4 +23,12 @@ I'm a **full-stack web developer/Hybrid Developer** focused on building polished
 **Backend & data:** Node.js, PostgreSQL, Prisma, Socket.IO, JWT, Clerk, Cloudinary  
 **Tools & deployment:** Git, Vite, Vercel, Railway
 
+## GitHub analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=waleeDkhanYT&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=transparent" alt="Waleed's GitHub statistics" />
+  <br />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waleeDkhanYT&layout=compact&langs_count=6&hide_border=true&theme=transparent" alt="Waleed's most-used languages" />
+</p>
+
 I enjoy taking an idea from interface to implementation—balancing thoughtful UI with the application logic and data behind it. Feel free to explore my repositories and connect through GitHub.
